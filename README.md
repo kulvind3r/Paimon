@@ -1,8 +1,8 @@
-# Paimon
+# Paimon 👹
 
 **Python Monitor** — lightweight macOS system monitor served over HTTP. Shows CPU, RAM, GPU, CPU/GPU temperature, and battery stats alongside a live log tail — all in a single-page dashboard accessible from any machine on the network.
 
-> Named after the demon Paimon. A play on **Py**thon **Mon**itor.
+Named after that damned demon, because MacMon, PyMon were already taken. 😞
 
 ## Dependencies
 
@@ -22,13 +22,13 @@ If `macmon` is not installed, the temperature cards will show a prompt to instal
 
 ```bash
 # defaults: tails /var/log/system.log on port 8765
-python macmon.py
+python paimon.py
 
 # custom tail file
-python macmon.py /path/to/file.log
+python paimon.py /path/to/file.log
 
 # custom tail file + port
-python macmon.py /path/to/file.log 9000
+python paimon.py /path/to/file.log 9000
 ```
 
 Open `http://<mac-ip>:8765` from any browser on the same network.
