@@ -218,7 +218,7 @@ h1{font-size:1.3rem;font-weight:700;letter-spacing:.4px;margin-bottom:.3rem;disp
 .tail-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:.65rem;flex-shrink:0}
 .tail-title{font-size:.65rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}
 .tail-path{font-size:.68rem;color:var(--accent);font-family:'SF Mono',monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:55%}
-pre{font-family:'SF Mono',monospace;font-size:.7rem;line-height:1.65;color:#cdd9e5;overflow-x:auto;overflow-y:auto;flex:1;min-height:0}
+pre{font-family:'SF Mono',monospace;font-size:.7rem;line-height:1.65;color:#cdd9e5;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;overflow-x:hidden;overflow-y:auto;flex:1;min-height:0}
 pre::-webkit-scrollbar{width:4px;height:4px}
 pre::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
 </style>
